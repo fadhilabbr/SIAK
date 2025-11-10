@@ -1,8 +1,8 @@
 public class Main {
     public static void main(String[] args) {
         Dosen pakBudi = new Dosen("Dr. Budi", "112233");
-        Mahasiswa ani = new Mahasiswa("Ani", "2024001");
-        Mahasiswa tono = new Mahasiswa("Tono", "2024002");
+        Mahasiswa_ ani = new Mahasiswa_ ("Ani", "2024001");
+        Mahasiswa_ tono = new Mahasiswa_ ("Tono", "2024002");
 
         System.out.println("=== DEMO SPRINT 1 ===" );
         

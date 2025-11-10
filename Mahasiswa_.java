@@ -1,12 +1,12 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class Mahasiswa {
+public class Mahasiswa_ {
     private String nama;
     private String nim;
     private Dosen pembimbing;
 
-    public Mahasiswa(String nama, String nim){
+    public Mahasiswa_(String nama, String nim){
         this.nama = nama;
         this.nim = nim;
     }

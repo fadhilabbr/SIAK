@@ -4,7 +4,7 @@ import java.util.List;
 public class Dosen {
     private String nama;
     private String nidn;
-    private List<Mahasiswa> mahasiswaBimbingan;
+    private List<Mahasiswa_> mahasiswaBimbingan;
 
     public Dosen(String nama, String nidn){
         this.nama = nama;
@@ -12,14 +12,14 @@ public class Dosen {
         this.mahasiswaBimbingan = new ArrayList<>();
     }
 
-    public void tambahMahasiswaBimbingan(Mahasiswa mhs){
+    public void tambahMahasiswaBimbingan(Mahasiswa_ mhs){
         this.mahasiswaBimbingan.add(mhs);
         System.out.println("INFO: " + mhs.getNama() + " berhasil menjadi bimbingan " + this.nama);
     }
 
     public void lihatDaftarBimbingan(){
         System.out.println("--- Daftar Bimbingan Dosen: " + this.nama + " ---");
-        for(Mahasiswa mhs : this.mahasiswaBimbingan){
+        for(Mahasiswa_ mhs : this.mahasiswaBimbingan){
             System.out.println("- " + mhs.getNama() + "( " + mhs.getNim() + ") ");
         }
     }
